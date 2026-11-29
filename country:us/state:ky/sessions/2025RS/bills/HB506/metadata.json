@@ -1,0 +1,114 @@
+{
+  "legislative_session": "2025RS",
+  "identifier": "HB506",
+  "title": "AN ACT relating to chronic pain treatments.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Drugs and Medicines",
+    "Effective Dates, Delayed",
+    "Health Benefit Plan Mandate",
+    "Health and Medical Services",
+    "Insurance, Health",
+    "Local Mandate",
+    "Medicaid",
+    "Physicians and Practitioners",
+    "Public Medical Assistance",
+    "Substance Abuse"
+  ],
+  "abstracts": [
+    {
+      "note": "Summary of Original Version",
+      "abstract": "Create a new section of Subtitle 17A of KRS Chapter 304 to establish that any health benefit plan that provides coverage for hospital, medical, or surgical expenses shall include coverage for chronic pain treatments provided by a licensed professional; amend KRS 205.522 to require Medicaid and Medicaid managed care organizations to include coverage for chronic pain treatments provided by a licensed professional; amend KRS 218A.172 to require that a health care practitioner discuss and refer or prescribe alternative chronic pain treatments before initially prescribing or dispensing a controlled substance; provide that certain provisions apply to health benefit plans issued or renewed on or after January 1, 2026; require the Cabinet for Health and Family Services or the Department for Medicaid Services to seek federal approval if it is determined that such approval is necessary, and comply with KRS 205.525; EFFECTIVE, in part, January 1, 2026."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [],
+  "actions": [
+    {
+      "description": "introduced in House",
+      "date": "2025-02-13T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:21:35Z"
+      }
+    },
+    {
+      "description": "to Committee on Committees (H)",
+      "date": "2025-02-13T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:21:35Z"
+      }
+    },
+    {
+      "description": "to Health Services (H)",
+      "date": "2025-02-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:21:35Z"
+      }
+    }
+  ],
+  "sponsorships": [],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/25RS/hb506/orig_bill.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/note/25RS/hb506/LM.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb506.html",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "BDR": "498"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ky/government",
+    "name": "Kentucky",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ky"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:21:35Z"
+  }
+}

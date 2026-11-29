@@ -1,0 +1,98 @@
+{
+  "legislative_session": "2025RS",
+  "identifier": "HB111",
+  "title": "AN ACT relating to soil conservation.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Administrative Regulations and Proceedings",
+    "Agriculture",
+    "Environment and Conservation",
+    "Forests and Forestry",
+    "Pollution",
+    "Water Supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Summary of Original Version",
+      "abstract": "Create new sections of KRS Chapter 262 to establish a Healthy Soils Program and a Healthy Soils Program fund in the Department for Natural Resources, Division of Conservation; require the department to provide technical advice and assistance and to assist with soil health assessments and soil health plans; require the commissioner to approve applications for grants and other types of financial assistance under the Healthy Soils Program; authorize the department to promulgate administrative regulations to implement the Healthy Soils Program and the Healthy Soils Program fund; amend KRS 146.100 to require the director of the Division of Conservation to have experience in healthy soil practices; amend KRS 224.71-110 to require the Agriculture Water Quality Authority to promote soil restoration and include an organic agriculture organization among appointments to the authority and add healthy soil practices as a committee; amend KRS 262.010 to define \"healthy soil practices,\" \"soil health,\" \"soil health assessment,\" and \"watershed health\"; amend KRS 262.020 to add restoration, biological diversity, watershed health, and healthy soil practices to the purpose of soil and water conservation districts; amend KRS 262.748 and 262.778 to conform."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [],
+  "actions": [
+    {
+      "description": "introduced in House",
+      "date": "2025-01-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:21:34Z"
+      }
+    },
+    {
+      "description": "to Committee on Committees (H)",
+      "date": "2025-01-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:21:34Z"
+      }
+    },
+    {
+      "description": "to Agriculture (H)",
+      "date": "2025-02-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:21:34Z"
+      }
+    }
+  ],
+  "sponsorships": [],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://apps.legislature.ky.gov/recorddocuments/bill/25RS/hb111/orig_bill.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb111.html",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "BDR": "375"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ky/government",
+    "name": "Kentucky",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ky"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:21:34Z"
+  }
+}
